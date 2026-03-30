@@ -1,0 +1,22 @@
+RTrader/
+├── public/
+│   ├── index.html
+│   ├── login.html
+│   ├── register.html
+│   └── dashboard.html
+│
+├── assets/
+│   ├── css/
+│   │   └── input.css
+│   │
+│   ├── js/npx tailwindcss -i ./assets/css/input.css -o ./dist/output.css --watch
+│   │   └── app.js
+│   │
+│   └── images/
+│
+├── dist/
+│   └── output.css
+│
+├── package.json
+├── tailwind.config.js
+└── postcss.config.js

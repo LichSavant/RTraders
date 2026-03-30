@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RTrader | Roblox Trading Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../dist/output.css" />
+</head>
+<body class="hero-bg min-h-screen text-white">
+
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/70 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+      <a href="index.html" class="text-2xl font-extrabold tracking-tight">
+        <span class="gradient-text">RTrader</span>
+      </a>
+
+      <nav class="hidden items-center gap-8 md:flex">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#market" class="nav-link">Market</a>
+        <a href="#analyzer" class="nav-link">Analyzer</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="register.html" class="btn-primary">Get Started</a>
+      </nav>
+
+      <button id="menuBtn" class="rounded-lg border border-white/10 p-2 md:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-white/10 bg-slate-950/95 px-6 py-4 md:hidden">
+      <div class="flex flex-col gap-4">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#market" class="nav-link">Market</a>
+        <a href="#analyzer" class="nav-link">Analyzer</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="register.html" class="btn-primary">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 grid-bg opacity-30"></div>
+      <div class="relative mx-auto grid max-w-7xl items-center gap-14 px-6 py-24 md:grid-cols-2 md:py-32">
+        <div>
+          <p class="mb-4 inline-flex rounded-full border border-blue-400/30 bg-blue-500/10 px-4 py-1 text-sm text-blue-300">
+            Premium Roblox Trading Experience
+          </p>
+
+          <h1 class="mb-6 text-5xl font-extrabold leading-tight md:text-7xl">
+            Trade smarter with <span class="gradient-text">RTrader</span>
+          </h1>
+
+          <p class="mb-8 max-w-xl text-lg text-slate-300">
+            A sleek trading hub for Roblox limiteds — monitor values, analyze deals, track trends, and make every trade feel calculated.
+          </p>
+
+          <div class="flex flex-col gap-4 sm:flex-row">
+            <a href="dashboard.html" class="btn-primary">Open Dashboard</a>
+            <a href="#features" class="btn-secondary">Explore Features</a>
+          </div>
+
+          <div class="mt-10 flex flex-wrap gap-8 text-slate-300">
+            <div>
+              <p class="text-3xl font-bold text-white" data-count="25000">0</p>
+              <p class="text-sm">Trades analyzed</p>
+            </div>
+            <div>
+              <p class="text-3xl font-bold text-white" data-count="9800">0</p>
+              <p class="text-sm">Items tracked</p>
+            </div>
+            <div>
+              <p class="text-3xl font-bold text-white" data-count="1200">0</p>
+              <p class="text-sm">Active flippers</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="card shadow-glow">
+            <div class="mb-6 flex items-center justify-between">
+              <div>
+                <p class="text-sm text-slate-400">Market Overview</p>
+                <h2 class="text-2xl font-bold">Roblox Limited Dashboard</h2>
+              </div>
+              <span class="rounded-full bg-green-500/20 px-3 py-1 text-sm text-green-400">Live</span>
+            </div>
+
+            <div class="space-y-4">
+              <div class="rounded-xl bg-white/5 p-4">
+                <div class="mb-2 flex items-center justify-between">
+                  <span class="text-slate-300">Dominus Infernus</span>
+                  <span class="text-green-400">+4.2%</span>
+                </div>
+                <div class="h-2 rounded-full bg-slate-800">
+                  <div class="h-2 w-4/5 rounded-full bg-blue-500"></div>
+                </div>
+              </div>
+
+              <div class="rounded-xl bg-white/5 p-4">
+                <div class="mb-2 flex items-center justify-between">
+                  <span class="text-slate-300">Valkyrie Helm</span>
+                  <span class="text-red-400">-1.3%</span>
+                </div>
+                <div class="h-2 rounded-full bg-slate-800">
+                  <div class="h-2 w-2/4 rounded-full bg-cyan-400"></div>
+                </div>
+              </div>
+
+              <div class="rounded-xl bg-white/5 p-4">
+                <div class="mb-2 flex items-center justify-between">
+                  <span class="text-slate-300">Ice Valk</span>
+                  <span class="text-green-400">+2.8%</span>
+                </div>
+                <div class="h-2 rounded-full bg-slate-800">
+                  <div class="h-2 w-3/5 rounded-full bg-purple-400"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 grid grid-cols-2 gap-4">
+              <div class="rounded-xl bg-white/5 p-4">
+                <p class="text-sm text-slate-400">Volume</p>
+                <p class="mt-2 text-2xl font-bold">1.2M</p>
+              </div>
+              <div class="rounded-xl bg-white/5 p-4">
+                <p class="text-sm text-slate-400">Top Demand</p>
+                <p class="mt-2 text-2xl font-bold">Rising</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="mx-auto max-w-7xl px-6 py-20">
+      <div class="mb-12 text-center">
+        <p class="mb-3 text-sm uppercase tracking-[0.3em] text-blue-300">Features</p>
+        <h2 class="text-4xl font-bold">Built for serious traders</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-slate-400">
+          Everything your trading site needs to feel premium, polished, and useful.
+        </p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+        <div class="card">
+          <h3 class="mb-3 text-xl font-semibold">Value Tracking</h3>
+          <p class="text-slate-400">Track item values and see how limiteds move over time.</p>
+        </div>
+        <div class="card">
+          <h3 class="mb-3 text-xl font-semibold">Trade Analyzer</h3>
+          <p class="text-slate-400">Quickly compare values before committing to a deal.</p>
+        </div>
+        <div class="card">
+          <h3 class="mb-3 text-xl font-semibold">Inventory Insights</h3>
+          <p class="text-slate-400">See your strongest items and overall market position.</p>
+        </div>
+        <div class="card">
+          <h3 class="mb-3 text-xl font-semibold">Market Signals</h3>
+          <p class="text-slate-400">Spot trends, momentum, and opportunities to flip smarter.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="market" class="mx-auto max-w-7xl px-6 py-10">
+      <div class="card">
+        <div class="mb-8 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Market Watch</p>
+            <h2 class="mt-2 text-3xl font-bold">Featured limited items</h2>
+          </div>
+          <a href="dashboard.html" class="btn-secondary">View Dashboard</a>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-3">
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+            <p class="text-lg font-semibold">Dominus Astra</p>
+            <p class="mt-2 text-slate-400">Value: 4,800,000</p>
+            <p class="mt-1 text-green-400">Demand: High</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+            <p class="text-lg font-semibold">Purple Wistful Wink</p>
+            <p class="mt-2 text-slate-400">Value: 920,000</p>
+            <p class="mt-1 text-yellow-400">Demand: Stable</p>
+          </div>
+          <div class="rounded-2xl border border-white/10 bg-white/5 p-5">
+            <p class="text-lg font-semibold">Silver King of the Night</p>
+            <p class="mt-2 text-slate-400">Value: 1,750,000</p>
+            <p class="mt-1 text-green-400">Demand: Rising</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="analyzer" class="mx-auto max-w-7xl px-6 py-20">
+      <div class="grid gap-8 md:grid-cols-2">
+        <div>
+          <p class="mb-3 text-sm uppercase tracking-[0.3em] text-purple-300">Analyzer</p>
+          <h2 class="mb-4 text-4xl font-bold">Instant trade value check</h2>
+          <p class="text-slate-400">
+            Use this mock analyzer for now. Later, this can connect to real values, demand, item lists, and user inventories.
+          </p>
+        </div>
+
+        <div class="card">
+          <form id="tradeForm" class="space-y-4">
+            <div>
+              <label class="mb-2 block text-sm text-slate-300">Your Offer Value</label>
+              <input id="giveValue" type="number" class="w-full rounded-xl border border-white/10 bg-slate-900 px-4 py-3 outline-none focus:border-blue-400" placeholder="Enter value">
+            </div>
+
+            <div>
+              <label class="mb-2 block text-sm text-slate-300">Their Offer Value</label>
+              <input id="receiveValue" type="number" class="w-full rounded-xl border border-white/10 bg-slate-900 px-4 py-3 outline-none focus:border-blue-400" placeholder="Enter value">
+            </div>
+
+            <button type="submit" class="btn-primary w-full">Analyze Trade</button>
+          </form>
+
+          <div id="tradeResult" class="mt-6 rounded-xl border border-white/10 bg-white/5 p-4 text-slate-300">
+            Result will appear here.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 px-6 py-8 text-center text-slate-400">
+    <p>© 2026 RTrader. Built for premium Roblox trading experiences.</p>
+  </footer>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
